@@ -1,0 +1,68 @@
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    align-items: start;
+}
+
+.order-summary-card {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #e9ecef;
+}
+
+.order-summary-card h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #1e2a38;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 5px 0;
+    border-bottom: 1px solid #e9ecef;
+    color: #555;
+}
+
+.summary-item:last-child { border-bottom: none; }
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 700;
+    padding-top: 10px;
+    margin-top: 6px;
+    color: #1e2a38;
+}
+
+.coupon-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.coupon-row input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+#couponMessage {
+    font-size: 12px;
+    margin-top: 6px;
+    display: block;
+}
+
+#couponMessage.valid   { color: #0f5132; }
+#couponMessage.invalid { color: #842029; }
+
+@media (max-width: 700px) {
+    .checkout-grid { grid-template-columns: 1fr; }
+}
