@@ -1,0 +1,8 @@
+.order-row-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.status-badge {
+    text-transform: capitalize;
+}
