@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page {
+    background: #fff;
+    border-radius: 10px;
+    padding: 48px 40px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.brand h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e2a38;
+    margin-bottom: 6px;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 32px;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-login {
+    display: block;
+    padding: 12px;
+    background: #1e2a38;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-login:hover { background: #28394d; }
+
+.btn-register {
+    display: block;
+    padding: 12px;
+    background: #fff;
+    color: #1e2a38;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-register:hover {
+    background: #f4f6f9;
+    border-color: #aab;
+}
+
+.footer-note {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.footer-note a {
+    color: #4e9af1;
+    text-decoration: none;
+}
+
+.footer-note a:hover { text-decoration: underline; }
