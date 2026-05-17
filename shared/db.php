@@ -1,10 +1,12 @@
 <?php
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "nextcart";
 
-$conn = new mysqli('localhost', 'root', '', 'nextcart');
+$conn = new mysqli($host, $user, $pass, $db);
 
-if($conn->connect_error){
+if ($conn->connect_error) {
     die("Connection Failed: " . $conn->connect_error);
 }
-
-
 ?>
