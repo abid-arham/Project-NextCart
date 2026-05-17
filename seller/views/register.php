@@ -53,7 +53,7 @@
     <button type="submit">Submit Registration</button>
 </form>
 
-<p>Already registered? <a href="login.php">Login here</a></p>
+<p>Already registered? <a href="/git/Project-NextCart/login.php">Login here</a></p>
 
 </body>
 </html>

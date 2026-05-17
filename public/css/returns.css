@@ -1,0 +1,17 @@
+.return-reason {
+    background: #fff8e1;
+    border-left: 4px solid #ffc107;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.return-approved {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.return-rejected {
+    color: #dc3545;
+    font-weight: 600;
+}

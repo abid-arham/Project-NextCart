@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Return Requests</title>
     <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/returns.css">
 </head>
 <body>
 
