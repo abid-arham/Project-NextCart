@@ -40,9 +40,9 @@ $_SESSION['role']      = $user['role'];
 
 switch ($user['role']) {
     case 'admin':            header("Location: /NextCart/admin/views/dashboard.php");    break;
-    case 'seller':           header("Location: /NextCart/seller/views/dashboard.php");   break;
+    case 'seller': header("Location: /git/Project-NextCart/seller/views/dashboard.php"); break;
     case 'customer':         header("Location: /NextCart/customer/views/dashboard.php"); break;
-    case 'delivery_manager': header("Location: /NextCart/delivery/views/dashboard.php"); break;
+    case 'delivery_manager': header("Location: /git/Project-NextCart/delivery/views/delivery_manager/dashboard.php"); break;
     default:                 header("Location: /NextCart/login.php");
 }
 exit;

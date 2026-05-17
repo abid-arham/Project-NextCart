@@ -1,0 +1,391 @@
+/* ================================================================
+   NEXTCART DELIVERY PANEL STYLESHEET
+   Matches seller panel style
+================================================================ */
+
+/* ===== RESET ===== */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    color: #1e2a38;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 28px;
+    border-bottom: 3px solid #4e9af1;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 15px;
+}
+
+/* ===== CARD EFFECT ===== */
+body > h2,
+body > p,
+body > div,
+body > table,
+body > form {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* ===== LINKS ===== */
+a {
+    display: inline-block;
+    color: #4e9af1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #1e2a38;
+    text-decoration: underline;
+}
+
+/* ===== TABLES ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+    border: none;
+}
+
+th {
+    background: #1e2a38;
+    color: #fff;
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 13px;
+    letter-spacing: 0.03em;
+}
+
+td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+tbody tr:hover {
+    background: #f1f7ff;
+}
+
+/* ===== FORMS ===== */
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+    border: 1px solid #dcdfe4;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #4e9af1;
+    box-shadow: 0 0 0 3px rgba(78, 154, 241, 0.12);
+}
+
+/* Inline form inside table */
+td form {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+td form input[type="text"],
+td form select {
+    margin-bottom: 0;
+    padding: 7px 10px;
+    font-size: 13px;
+}
+
+td form select {
+    width: auto;
+    min-width: 130px;
+}
+
+td form input[type="text"] {
+    width: 150px;
+}
+
+/* ===== BUTTONS ===== */
+button,
+input[type="submit"],
+input[type="button"],
+a.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #4e9af1;
+    color: #fff !important;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+button:hover,
+input[type="submit"]:hover,
+a.btn:hover {
+    background: #357bd8;
+    text-decoration: none;
+}
+
+td button {
+    padding: 7px 14px;
+    font-size: 13px;
+}
+
+/* ===== MESSAGES ===== */
+.success,
+p[style*="color:green"],
+p[style*="color: green"] {
+    background: #d1e7dd !important;
+    color: #0f5132 !important;
+    padding: 12px 16px !important;
+    border-radius: 6px !important;
+    border-left: 4px solid #28a745 !important;
+    margin-bottom: 20px !important;
+    font-weight: 500 !important;
+    box-shadow: none !important;
+}
+
+.error,
+p[style*="color:red"],
+p[style*="color: red"] {
+    background: #f8d7da !important;
+    color: #842029 !important;
+    padding: 12px 16px !important;
+    border-radius: 6px !important;
+    border-left: 4px solid #dc3545 !important;
+    margin-bottom: 20px !important;
+    font-weight: 500 !important;
+    box-shadow: none !important;
+}
+
+/* ===== DASHBOARD STAT CARDS ===== */
+.stats-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 22px 28px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    min-width: 180px;
+    flex: 1;
+    border-top: 4px solid #4e9af1;
+}
+
+.stat-card.blue   { border-top-color: #4e9af1; background: #e8f4ff; }
+.stat-card.green  { border-top-color: #28a745; background: #d4edda; }
+.stat-card.orange { border-top-color: #fd7e14; background: #fff3cd; }
+.stat-card.red    { border-top-color: #dc3545; background: #f8d7da; }
+
+.stat-card h3 {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+    margin-top: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.stat-card p {
+    font-size: 34px;
+    font-weight: bold;
+    color: #1e2a38;
+    margin: 0;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+/* ===== LIVE STATS BAR ===== */
+.live-stats {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    box-shadow: none !important;
+}
+
+.live-stats span {
+    font-weight: bold;
+    color: #1e2a38;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin-bottom: 20px;
+}
+
+.nav-links a {
+    padding: 10px 16px;
+    background: #fff;
+    border: 1px solid #dcdfe4;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #1e2a38;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.nav-links a:hover {
+    background: #4e9af1;
+    color: #fff;
+    border-color: #4e9af1;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+/* ===== DELIVERY STATUS BADGES ===== */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.status-assigned   { background: #fff3cd; color: #856404; }
+.status-picked_up  { background: #cff4fc; color: #055160; }
+.status-in_transit { background: #cfe2ff; color: #084298; }
+.status-delivered  { background: #d1e7dd; color: #0f5132; }
+.status-failed     { background: #f8d7da; color: #842029; }
+
+/* ===== REPORT TABLES ===== */
+.success-rate-high { color: #28a745; font-weight: 700; }
+.success-rate-low  { color: #dc3545; font-weight: 700; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .stats-grid {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        min-width: unset;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+
+    td form {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    td form input[type="text"],
+    td form select {
+        width: 100%;
+    }
+}

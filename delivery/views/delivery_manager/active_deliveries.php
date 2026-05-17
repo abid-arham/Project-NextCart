@@ -2,11 +2,12 @@
 <html>
 <head>
     <title>Active Deliveries</title>
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/delivery.css">
 </head>
 <body>
 
 <h2>Active Deliveries</h2>
-<a href="/nextcart/controllers/DashboardController.php">Back to Dashboard</a>
+<a href="/git/Project-NextCart/delivery/controllers/DashboardController.php">Back to Dashboard</a>
 
 <?php if ($success): ?>
     <p style="color:green">Status updated successfully.</p>
@@ -29,7 +30,7 @@
         <td><?php echo $d['status']; ?></td>
         <td><?php echo $d['assigned_at']; ?></td>
         <td>
-            <form method="POST" action="/nextcart/controllers/ActiveDeliveryController.php">
+            <form method="POST" action="/git/Project-NextCart/delivery/controllers/ActiveDeliveryController.php">
                 <input type="hidden" name="assign_id" value="<?php echo $d['id']; ?>">
                 <select name="new_status">
                     <option value="picked_up">Picked Up</option>

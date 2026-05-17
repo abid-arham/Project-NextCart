@@ -1,24 +1,31 @@
 <?php
 session_start();
 if (!isset($_SESSION['user_id']) || $_SESSION['role'] !== 'delivery_manager') {
-    header("Location: /nextcart/controllers/LoginController.php");
+    header("Location: /git/Project-NextCart/login.php");
     exit;
 }
 
-require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../../shared/db.php';
 require_once __DIR__ . '/../models/ZoneModel.php';
 
-$model = new ZoneModel($conn);
+$model   = new ZoneModel($conn);
 $success = false;
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_zone'])) {
-    $model->addZone($_POST['zone_name'], $_POST['delivery_fee'], $_POST['estimated_days']);
-    $success = true;
+    $zone_name     = trim($_POST['zone_name']);
+    $delivery_fee  = $_POST['delivery_fee'];
+    $estimated_days = $_POST['estimated_days'];
+
+    if (!empty($zone_name) && is_numeric($delivery_fee) && is_numeric($estimated_days)) {
+        $model->addZone($zone_name, $delivery_fee, $estimated_days);
+        $success = true;
+    }
 }
 
-if (isset($_GET['delete'])) {
-    $model->deleteZone((int)$_GET['delete']);
-    header("Location: /nextcart/controllers/ZoneController.php");
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete_zone'])) {
+    $zone_id = (int)$_POST['zone_id'];
+    $model->deleteZone($zone_id);
+    header("Location: /git/Project-NextCart/delivery/controllers/ZoneController.php");
     exit;
 }
 
