@@ -1,0 +1,29 @@
+.report-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.report-controls .inline-form {
+    gap: 10px;
+}
+
+.report-summary .stats-grid {
+    margin-top: 10px;
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .sidebar,
+    .report-controls,
+    .back-link {
+        display: none;
+    }
+
+    .main {
+        padding: 0;
+    }
+}
