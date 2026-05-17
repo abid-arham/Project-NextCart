@@ -41,6 +41,7 @@ $errors = [
         <a href="sellers.php">Sellers</a>
         <a href="categories.php" class="active">Categories</a>
         <a href="users.php">Users</a>
+        <a href="products.php">Products</a>
         <a href="orders.php">Orders</a>
         <a href="disputes.php">Disputes</a>
         <a href="coupons.php">Platform Coupons</a>

@@ -34,6 +34,7 @@ if ($filter === 'approved') $sellers = array_filter($sellers, fn($s) =>  $s['is_
         <a href="sellers.php" class="active">Sellers</a>
         <a href="categories.php">Categories</a>
         <a href="users.php">Users</a>
+        <a href="products.php">Products</a>
         <a href="orders.php">Orders</a>
         <a href="disputes.php">Disputes</a>
         <a href="coupons.php">Platform Coupons</a>
