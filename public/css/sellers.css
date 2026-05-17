@@ -1,0 +1,107 @@
+/* ── Filter tabs ── */
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filter-tab {
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #555;
+    background: #fff;
+    border: 1px solid #dee2e6;
+    transition: all 0.2s;
+}
+
+.filter-tab:hover {
+    background: #f0f4f8;
+    color: #1e2a38;
+}
+
+.filter-tab.active {
+    background: #1e2a38;
+    color: #fff;
+    border-color: #1e2a38;
+}
+
+/* ── Seller info cell ── */
+.seller-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.seller-shop {
+    font-weight: 600;
+    color: #1e2a38;
+    font-size: 13px;
+}
+
+.seller-owner {
+    font-size: 12px;
+    color: #888;
+}
+
+/* ── Contact cell ── */
+.seller-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+    color: #555;
+}
+
+/* ── Commission form ── */
+.commission-form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.commission-form input[type="number"] {
+    width: 65px;
+    padding: 5px 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #333;
+    background: #fff;
+}
+
+/* ── Action buttons cell ── */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.action-buttons form {
+    display: inline;
+}
+
+/* ── Status badges ── */
+.status-pending  { background: #fff3cd; color: #856404; }
+.status-active   { background: #d1e7dd; color: #0f5132; }
+.status-suspended{ background: #f8d7da; color: #842029; }
+.status-rejected { background: #f8d7da; color: #842029; }
+
+.decision-text {
+    font-size: 12px;
+    color: #555;
+}
+
+.decision-muted {
+    color: #aaa;
+}
+
+/* ── Empty state ── */
+.empty-state {
+    text-align: center;
+    padding: 40px 0;
+    color: #aaa;
+    font-size: 14px;
+}
