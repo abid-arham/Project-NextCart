@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Create Coupon</title>
     <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/coupons.css">
 </head>
 <body>
 

@@ -18,7 +18,8 @@ $stmt2 = $conn->prepare(
         SUM(oi.quantity) AS total_units
      FROM order_items oi
      JOIN orders o ON o.id = oi.order_id
-     WHERE oi.seller_id = ?
+     JOIN products p ON p.id = oi.product_id
+     WHERE p.seller_id = ?
      AND oi.item_status = 'delivered'"
 );
 $stmt2->bind_param("i", $_SESSION['seller_id']);
@@ -34,12 +35,12 @@ $net_payout   = $gross - $commission;
 <head>
     <meta charset="UTF-8">
     <title>Earnings Summary</title>
-    <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>public/css/seller.css">
 </head>
 <body>
 
 <h2>Earnings Summary</h2>
-<a href="/git/Project-NextCart/seller/views/dashboard.php">Dashboard</a>
+<a href="<?= BASE_URL ?>seller/views/dashboard.php">Dashboard</a>
 
 <div style="display: flex; gap: 20px; margin: 20px 0; flex-wrap: wrap;">
     <div style="border: 1px solid #ccc; padding: 20px; border-radius: 5px; min-width: 160px;">

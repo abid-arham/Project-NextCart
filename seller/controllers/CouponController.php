@@ -45,7 +45,7 @@ elseif ($action === 'create') {
 elseif ($action === 'toggle') {
     $coupon_id = (int)$_GET['id'];
     $model->toggleCoupon($coupon_id, $seller_id);
-    header("Location: /ecommerce-store/seller/controllers/CouponController.php?action=list");
+    header("Location: /git/Project-NextCart/seller/controllers/CouponController.php?action=list");
     exit;
 }
 
@@ -53,6 +53,6 @@ elseif ($action === 'toggle') {
 elseif ($action === 'delete') {
     $coupon_id = (int)$_GET['id'];
     $model->deleteCoupon($coupon_id, $seller_id);
-    header("Location: /ecommerce-store/seller/controllers/CouponController.php?action=list");
+    header("Location: /git/Project-NextCart/seller/controllers/CouponController.php?action=list");
     exit;
 }

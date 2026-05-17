@@ -8,6 +8,7 @@ require_once __DIR__ . '/../../auth_guard.php';
     <meta charset="UTF-8">
     <title>Edit Product</title>
     <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/products.css">
 </head>
 <body>
 

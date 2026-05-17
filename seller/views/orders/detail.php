@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Order Detail</title>
     <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/orders.css">
 </head>
 <body>
 

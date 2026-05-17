@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Product Reviews</title>
     <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/reviews.css">
 </head>
 <body>
 
@@ -42,10 +43,7 @@
         <form method="POST"
               action="/git/Project-NextCart/seller/controllers/ReviewController.php?action=reply">
             <input type="hidden" name="review_id" value="<?= $review['id'] ?>">
-            <textarea name="reply" rows="2" style="width: 100%;"
-                      placeholder="<?= !empty($review['seller_reply']) ? 'Update your reply...' : 'Write a reply...' ?>">
-                <?= htmlspecialchars($review['seller_reply'] ?? '') ?>
-            </textarea>
+            <textarea name="reply" rows="2" style="width: 100%;" placeholder="<?= !empty($review['seller_reply']) ? 'Update your reply...' : 'Write a reply...' ?>"><?= htmlspecialchars($review['seller_reply'] ?? '') ?></textarea>
             <button type="submit">
                 <?= !empty($review['seller_reply']) ? 'Update Reply' : 'Reply' ?>
             </button>

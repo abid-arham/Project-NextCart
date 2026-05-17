@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>My Products</title>
-    <link rel="stylesheet" href="/git/Project-NextCart/public/css/seller.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>public/css/seller.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>public/css/products.css">
 </head>
 <body>
 
 <h2>My Products</h2>
-<a href="/git/Project-NextCart/seller/controllers/ProductController.php?action=add">+ Add New Product</a>
-<a href="/git/Project-NextCart/seller/views/dashboard.php">Dashboard</a>
+<a href="<?= BASE_URL ?>seller/controllers/ProductController.php?action=add">+ Add New Product</a>
+<a href="<?= BASE_URL ?>seller/views/dashboard.php">Dashboard</a>
 
 <?php if (!empty($_GET['error'])): ?>
     <p style="color: red;"><?= htmlspecialchars($_GET['error']) ?></p>
@@ -44,9 +45,9 @@
             <tr>
                 <td>
                     <?php if ($product['primary_image_path']): ?>
-                        <img src="/git/Project-NextCart/<?= htmlspecialchars($product['primary_image_path']) ?>"
+                        <img src="<?= BASE_URL . htmlspecialchars($product['primary_image_path']) ?>"
                         width="60" height="60" style="object-fit:cover;"
-                        onerror="this.src='/git/Project-NextCart/uploads/placeholder.jpg'">
+                        onerror="this.src='<?= BASE_URL ?>uploads/placeholder.jpg'">
                     <?php endif; ?>
                 </td>
                 <td><?= htmlspecialchars($product['name']) ?></td>
@@ -54,7 +55,7 @@
                 <td>৳<?= number_format($product['price'], 2) ?></td>
                 <td>
                     <form method="POST"
-                          action="/git/Project-NextCart/seller/controllers/ProductController.php?action=update_stock"
+                          action="<?= BASE_URL ?>seller/controllers/ProductController.php?action=update_stock"
                           style="display: flex; gap: 4px; align-items: center;">
                         <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
                         <input type="number" name="stock_qty" value="<?= $product['stock_qty'] ?>"
@@ -64,18 +65,21 @@
                 </td>
                 <td><?= $product['is_available'] ? 'Active' : 'Hidden' ?></td>
                 <td>
-                    <a href="/git/Project-NextCart/seller/controllers/ProductController.php?action=edit&id=<?= $product['id'] ?>">
+                    <a href="<?= BASE_URL ?>seller/controllers/ProductController.php?action=edit&id=<?= $product['id'] ?>">
                         Edit
                     </a>
                     |
-                    <a href="/git/Project-NextCart/seller/controllers/ProductController.php?action=toggle&id=<?= $product['id'] ?>">
+                    <a href="<?= BASE_URL ?>seller/controllers/ProductController.php?action=toggle&id=<?= $product['id'] ?>">
                         <?= $product['is_available'] ? 'Hide' : 'Show' ?>
                     </a>
                     |
-                    <a href="/git/Project-NextCart/seller/controllers/ProductController.php?action=delete&id=<?= $product['id'] ?>"
-                       onclick="return confirm('Are you sure you want to delete this product?')">
-                        Delete
-                    </a>
+                    <form method="POST"
+                          action="<?= BASE_URL ?>seller/controllers/ProductController.php?action=delete"
+                          style="display: inline;"
+                          onsubmit="return confirm('Are you sure you want to delete this product?')">
+                        <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
+                        <button type="submit">Delete</button>
+                    </form>
                 </td>
             </tr>
             <?php endforeach; ?>
@@ -85,5 +89,3 @@
 
 </body>
 </html>
-
-

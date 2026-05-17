@@ -95,7 +95,7 @@ elseif ($action === 'toggle') {
 
 // DELETE
 elseif ($action === 'delete') {
-    $product_id = (int)$_GET['id'];
+    $product_id = (int)$_POST['product_id'];
     $deleted    = $model->deleteProduct($product_id, $seller_id);
     $error_msg  = '';
     if (!$deleted) {
