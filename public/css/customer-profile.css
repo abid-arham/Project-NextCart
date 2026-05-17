@@ -1,0 +1,32 @@
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e9ecef;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.profile-info p {
+    font-size: 14px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f3f5;
+    color: #444;
+}
+
+.profile-info p:last-child { border-bottom: none; }
+
+.profile-info strong {
+    color: #888;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin-right: 8px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
