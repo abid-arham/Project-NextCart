@@ -29,7 +29,7 @@ class DeliveryModel {
         $result = $this->conn->query("
             SELECT COUNT(*) as total FROM delivery_assignments
             WHERE status = 'delivered'
-            AND DATE(assigned_at) = CURDATE()
+            AND DATE(updated_at) = CURDATE()
         ");
         return $result->fetch_assoc()['total'];
     }
@@ -73,18 +73,29 @@ class DeliveryModel {
         return $result->fetch_all(MYSQLI_ASSOC);
     }
 
-    // Update delivery status
+    // Update delivery status — SQL Injection fix
     public function updateStatus($assign_id, $new_status, $fail_reason) {
         $stmt = $this->conn->prepare("
-            UPDATE delivery_assignments SET status = ?, fail_reason = ? WHERE id = ?
+            UPDATE delivery_assignments
+            SET status = ?, fail_reason = ?, updated_at = NOW()
+            WHERE id = ?
         ");
         $stmt->bind_param("ssi", $new_status, $fail_reason, $assign_id);
         $stmt->execute();
 
         if ($new_status === 'delivered') {
-            $result = $this->conn->query("SELECT order_id FROM delivery_assignments WHERE id = $assign_id");
-            $row = $result->fetch_assoc();
-            $this->conn->query("UPDATE orders SET status = 'delivered' WHERE id = " . $row['order_id']);
+            $stmt2 = $this->conn->prepare("
+                SELECT order_id FROM delivery_assignments WHERE id = ?
+            ");
+            $stmt2->bind_param("i", $assign_id);
+            $stmt2->execute();
+            $row = $stmt2->get_result()->fetch_assoc();
+
+            $stmt3 = $this->conn->prepare("
+                UPDATE orders SET status = 'delivered' WHERE id = ?
+            ");
+            $stmt3->bind_param("i", $row['order_id']);
+            $stmt3->execute();
         }
     }
 

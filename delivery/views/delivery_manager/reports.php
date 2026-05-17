@@ -2,11 +2,12 @@
 <html>
 <head>
     <title>Reports</title>
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/delivery.css">
 </head>
 <body>
 
 <h2>Delivery Reports</h2>
-<a href="/nextcart/controllers/DashboardController.php">Back to Dashboard</a>
+<a href="/git/Project-NextCart/delivery/controllers/DashboardController.php">Back to Dashboard</a>
 
 <h3>Agent Performance</h3>
 <table border="1" cellpadding="8">

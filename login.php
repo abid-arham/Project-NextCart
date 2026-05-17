@@ -6,7 +6,7 @@ if (isset($_SESSION['role'])) {
         case 'admin':            header("Location: admin/views/dashboard.php");    exit;
         case 'seller':           header("Location: seller/views/dashboard.php");   exit;
         case 'customer':         header("Location: customer/views/dashboard.php"); exit;
-        case 'delivery_manager': header("Location: delivery/views/dashboard.php"); exit;
+        case 'delivery_manager': header("Location: delivery/views/delivery_manager/dashboard.php"); exit;
     }
 }
 

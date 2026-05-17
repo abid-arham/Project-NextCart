@@ -1,11 +1,14 @@
+
+
 <!DOCTYPE html>
 <html>
 <head>
     <title>Dashboard</title>
+    <link rel="stylesheet" href="/git/Project-NextCart/public/css/delivery.css">
 </head>
 <body>
 
-<h2>Welcome, <?php echo htmlspecialchars($_SESSION['name']); ?></h2>
+<h2>Welcome, <?php echo htmlspecialchars($_SESSION['user_name']); ?></h2>
 
 <div style="display:flex; gap:20px;">
     <div style="background:#f0f0f0; padding:20px; border-radius:10px;">
@@ -31,18 +34,18 @@
 </div>
 
 <br>
-<a href="/nextcart/controllers/AgentController.php">Manage Agents</a> |
-<a href="/nextcart/controllers/ZoneController.php">Manage Zones</a> |
-<a href="/nextcart/controllers/DispatchController.php">Dispatch Orders</a> |
-<a href="/nextcart/controllers/ActiveDeliveryController.php">Active Deliveries</a> |
-<a href="/nextcart/controllers/HistoryController.php">Delivery History</a> |
-<a href="/nextcart/controllers/ReportController.php">Reports</a> |
-<a href="/nextcart/logout.php">Logout</a>
+<a href="/git/Project-NextCart/delivery/controllers/AgentController.php">Manage Agents</a> |
+<a href="/git/Project-NextCart/delivery/controllers/ZoneController.php">Manage Zones</a> |
+<a href="/git/Project-NextCart/delivery/controllers/DispatchController.php">Dispatch Orders</a> |
+<a href="/git/Project-NextCart/delivery/controllers/ActiveDeliveryController.php">Active Deliveries</a> |
+<a href="/git/Project-NextCart/delivery/controllers/HistoryController.php">Delivery History</a> |
+<a href="/git/Project-NextCart/delivery/controllers/ReportController.php">Reports</a> |
+<a href="/git/Project-NextCart/controllers/LogoutController.php">Logout</a>
 
 <script>
 function loadLiveStats() {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', '/nextcart/api/delivery_status.php', true);
+    xhr.open('GET', '/git/Project-NextCart/delivery/api/delivery_status.php', true);
     xhr.onreadystatechange = function() {
         if (xhr.readyState === 4 && xhr.status === 200) {
             var data = JSON.parse(xhr.responseText);
