@@ -1,0 +1,28 @@
+.cart-qty-form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cart-qty-form input[type="number"] {
+    width: 65px;
+    padding: 5px 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.cart-summary {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e9ecef;
+    font-size: 15px;
+}
+
+.cart-summary strong { color: #1e2a38; }
+
+.cart-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+}
