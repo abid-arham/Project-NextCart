@@ -1,0 +1,46 @@
+.announcement-form {
+    display: grid;
+    gap: 10px;
+}
+
+.announcement-form input[type="text"],
+.announcement-form select,
+.announcement-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 13px;
+    background: #fff;
+}
+
+.announcement-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #555;
+}
+
+.action-form textarea {
+    min-height: 70px;
+    padding: 6px 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 20px 0;
+    color: #aaa;
+}
+
+.hint {
+    font-size: 12px;
+    color: #888;
+}
