@@ -1,0 +1,56 @@
+/* ── Add form ── */
+.add-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.add-form select,
+.add-form input[type="text"] {
+    padding: 8px 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #333;
+    background: #fff;
+}
+
+.add-form select { min-width: 180px; }
+.add-form input[type="text"] { min-width: 160px; }
+
+/* ── Category name cell ── */
+.cat-name {
+    font-weight: 500;
+    color: #1e2a38;
+}
+
+.subcategory-indent {
+    color: #aaa;
+    margin-right: 6px;
+    font-size: 13px;
+}
+
+/* ── Action cell ── */
+.action-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.action-form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.action-form input[type="text"] {
+    padding: 6px 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #333;
+    background: #fff;
+    width: 130px;
+}
