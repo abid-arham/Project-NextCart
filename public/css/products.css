@@ -1,0 +1,41 @@
+.product-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+}
+
+.stock-low {
+    color: #dc3545;
+    font-weight: 700;
+}
+
+.stock-ok {
+    color: #28a745;
+    font-weight: 700;
+}
+
+form[style*="display: flex"],
+form[style*="display:flex"] {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+form[style*="display: flex"] input[type="number"] {
+    width: 70px !important;
+    padding: 6px 8px !important;
+    margin-bottom: 0 !important;
+}
+
+form[style*="display: flex"] button {
+    padding: 6px 12px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+}
