@@ -20,9 +20,12 @@ if ($year < 2000) {
     $year = (int)date('Y');
 }
 
-$summary = $model->getMonthlySummary($month, $year);
-$topSellers = $model->getTopSellers($month, $year, 5);
-$topCategories = $model->getTopCategories($month, $year, 5);
+$summary           = $model->getMonthlySummary($month, $year);
+$topSellers        = $model->getTopSellers($month, $year, 5);
+$topCategories     = $model->getTopCategories($month, $year, 5);
+$deliverySummary   = $model->getDeliveryPerformanceSummary($month, $year);
+$agentPerformance  = $model->getAgentPerformance($month, $year, 10);
+$zonePerformance   = $model->getZonePerformance($month, $year);
 
 $monthLabel = date('F Y', strtotime(sprintf('%04d-%02d-01', $year, $month)));
 
@@ -46,6 +49,7 @@ $monthLabel = date('F Y', strtotime(sprintf('%04d-%02d-01', $year, $month)));
         <a href="sellers.php">Sellers</a>
         <a href="categories.php">Categories</a>
         <a href="users.php">Users</a>
+        <a href="products.php">Products</a>
         <a href="orders.php">Orders</a>
         <a href="disputes.php">Disputes</a>
         <a href="coupons.php">Platform Coupons</a>
